@@ -24,6 +24,6 @@
 
 #include "etraxfs_dma.h"
 
-qemu_irq *etraxfs_pic_init(CPUState *env, target_phys_addr_t base);
+qemu_irq *cris_pic_init_cpu(CPUState *env);
 void *etraxfs_eth_init(NICInfo *nd, CPUState *env,
                        target_phys_addr_t base, int phyaddr);
